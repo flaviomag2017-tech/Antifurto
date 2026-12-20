@@ -83,7 +83,8 @@ https://github.com/flaviomag2017-tech/Antifurto
 - Batterie o porta USB per l’alimentazione
 - Niente componenti esterni per la versione base
 
-Per aumentare la robustezza del progetto si possono collegare sensori aggiuntivi ai pin del micro:bit, purché il codice venga adattato di conseguenza.
+Per aumentare la robustezza del progetto si possono collegare banalmente cucchiai o altri materiali conduttori, con dei cavi a coccodrillo, senza bisogno di riadattare il codice
+> Nota: per il suono è consigliato usare un micro:bit V2, altrimenti con la micro:bit centrale e la micro:bit telecomando avranno bisogno di un altoparlante esterno, cosa un po' scomoda se è da portare in giro
 
 ## Personalizzazione
 
