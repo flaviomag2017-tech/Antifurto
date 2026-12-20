@@ -1,21 +1,96 @@
-CUSTOM EDUCATIONAL LICENSE & COPYRIGHT NOTICE
+LICENZA D'USO LIMITATO E AVVISO SUL COPYRIGHT
+LIMITED-USE LICENSE AND COPYRIGHT NOTICE
 
-Copyright (c) 2026 Flavio
+Copyright (c) 2026 Flavio. Tutti i diritti riservati.
+Copyright (c) 2026 Flavio. All rights reserved.
 
-[IT] CONDIZIONI D'USO (ITALIANO):
-Questo progetto è protetto da copyright. L'utilizzo è regolato dalle seguenti condizioni:
-
-1. USO DIDATTICO E PERSONALE: È permesso copiare, studiare e modificare il codice per uso personale, privato o didattico (scuole, corsi, università).
-2. OBBLIGO DI ATTRIBUZIONE: In ogni caso di utilizzo, copia o modifica (anche parziale), è OBBLIGATORIO citare chiaramente l'autore originale inserendo la dicitura: "Creato originariamente da Flavio".
-3. DIVIETO DI VENDITA: È tassativamente vietato vendere, noleggiare o trarre profitto economico da questo progetto, dal suo codice o dai suoi asset.
-4. DIVIETO DI VIDEO: È vietato registrare o trasmettere il gameplay o il software su piattaforme video (YouTube, TikTok, Twitch, ecc.) senza autorizzazione scritta.
+Questa è una licenza personalizzata e limitata; non è una licenza open source standard. L'accesso pubblico al repository non concede diritti ulteriori rispetto a quelli indicati qui.
+This is a custom, limited license; it is not a standard open-source license. Public access to this repository does not grant rights beyond those stated here.
 
 ---
 
-[EN] TERMS AND CONDITIONS (ENGLISH):
-Copyright (c) 2026 Flavio. All rights reserved.
+## ITALIANO — CONDIZIONI D'USO
 
-1. EDUCATIONAL & PERSONAL USE: Permission is granted to copy, modify, and use this software strictly for personal, private, or educational purposes.
-2. MANDATORY ATTRIBUCTION: Any use, copy, or modification of this software requires clear and visible credit to the original author: "Originally created by Flavio".
-3. NO COMMERCIAL USE: You may not sell, monetize, or exploit this software or its assets for profit.
-4. NO VIDEO/STREAMING: Broadcasting or uploading videos of this software to public platforms (YouTube, TikTok, Twitch, etc.) is strictly prohibited without prior written consent.
+### 1. Ambito
+
+Queste condizioni si applicano al codice sorgente, ai blocchi MakeCode, alla documentazione e agli eventuali materiali inclusi in questo progetto (i "Materiali"). Tutti i diritti non espressamente concessi restano riservati all'autore.
+
+### 2. Permesso limitato
+
+È concesso un permesso personale, non esclusivo e non trasferibile per consultare, studiare, eseguire e modificare i Materiali esclusivamente per uso personale e non commerciale o per attività didattiche non commerciali, ad esempio in scuole, corsi e università.
+
+Le copie e le modifiche sono consentite solo per tali finalità private o didattiche e restano soggette a tutte le condizioni di questa licenza.
+
+### 3. Attribuzione obbligatoria
+
+Ogni copia o modifica deve conservare questa dicitura, in modo chiaro e visibile:
+
+> Creato originariamente da Flavio
+
+Quando il progetto o parti di esso vengono presentati o utilizzati in un contesto in cui l'attribuzione è possibile, è necessario indicare chiaramente l'autore originale.
+
+### 4. Divieto di uso commerciale
+
+Non è consentito vendere, concedere in licenza, noleggiare, monetizzare o sfruttare commercialmente i Materiali, né utilizzarli per ottenere un vantaggio economico diretto o indiretto, senza preventiva autorizzazione scritta dell'autore.
+
+### 5. Divieto di ridistribuzione e pubblicazione
+
+Senza preventiva autorizzazione scritta dell'autore, non è consentito distribuire, ripubblicare, caricare, ospitare, condividere o rendere altrimenti disponibili al pubblico copie dei Materiali, né versioni modificate o opere derivate. Questo divieto comprende, a titolo esemplificativo, fork o mirror pubblici, repository, siti web, archivi e piattaforme di condivisione.
+
+È consentito condividere il collegamento al repository ufficiale, senza ripubblicarne i Materiali.
+
+### 6. Divieto di video e streaming
+
+Senza preventiva autorizzazione scritta dell'autore, non è consentito registrare, trasmettere in diretta o pubblicare video che mostrino i Materiali o il loro funzionamento su piattaforme pubbliche, incluse YouTube, TikTok e Twitch.
+
+### 7. Richiesta di autorizzazioni
+
+Per usi non previsti o vietati da questa licenza, è necessario ottenere una preventiva autorizzazione scritta dall'autore.
+
+### 8. Esclusione di garanzia
+
+I Materiali sono forniti "così come sono", senza garanzie espresse o implicite, nei limiti consentiti dalla legge applicabile. L'autore non garantisce che il progetto sia adatto a uno scopo specifico o privo di errori.
+
+---
+
+## ENGLISH — TERMS OF USE
+
+### 1. Scope
+
+These terms apply to the source code, MakeCode blocks, documentation, and any other materials included in this project (the "Materials"). All rights not expressly granted are reserved by the author.
+
+### 2. Limited permission
+
+A personal, non-exclusive, non-transferable permission is granted to view, study, run, and modify the Materials solely for personal, non-commercial use or non-commercial educational activities, such as use in schools, courses, and universities.
+
+Copies and modifications are permitted only for these private or educational purposes and remain subject to all terms of this license.
+
+### 3. Required attribution
+
+Every copy or modification must retain the following notice in a clear and visible manner:
+
+> Originally created by Flavio
+
+Whenever the project or any part of it is presented or used in a context where attribution is possible, the original author must be clearly credited.
+
+### 4. No commercial use
+
+Without the author's prior written permission, you may not sell, license, rent, monetize, or commercially exploit the Materials, or use them to obtain any direct or indirect financial benefit.
+
+### 5. No redistribution or publication
+
+Without the author's prior written permission, you may not distribute, republish, upload, host, share, or otherwise make copies of the Materials available to the public, including modified versions or derivative works. This prohibition includes, by way of example, public forks or mirrors, repositories, websites, archives, and sharing platforms.
+
+You may share a link to the official repository, provided that you do not republish its Materials.
+
+### 6. No video or streaming
+
+Without the author's prior written permission, you may not record, livestream, or publish videos showing the Materials or their operation on public platforms, including YouTube, TikTok, and Twitch.
+
+### 7. Permission requests
+
+Any use not covered by, or prohibited under, this license requires the author's prior written permission.
+
+### 8. Disclaimer of warranty
+
+The Materials are provided "as is," without warranties of any kind, express or implied, to the extent permitted by applicable law. The author does not warrant that the project is suitable for any particular purpose or free of errors.
